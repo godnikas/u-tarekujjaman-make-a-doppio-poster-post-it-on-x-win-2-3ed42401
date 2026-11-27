@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Doppio poster</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1200px; height: 675px; overflow: hidden;
+    font-family: 'Inter', system-ui, sans-serif; color: #F3EEE9;
+    background: radial-gradient(900px 600px at 85% -10%, #4A2E6B 0%, #2E2144 45%, #221736 100%); }
+  .wrap { position: relative; width: 1200px; height: 675px; padding: 44px 56px; }
+  .blob { position: absolute; border-radius: 50%; opacity: .55; }
+  .b1 { width: 340px; height: 340px; right: -90px; top: -110px; background: #F0664A; opacity: .28; }
+  .b2 { width: 220px; height: 220px; right: 330px; bottom: -120px; background: #F4A47E; opacity: .16; }
+  .logo { position: relative; height: 64px; }
+  .logo svg { height: 64px; width: auto; display: block; }
+  h1 { position: relative; margin-top: 26px; font-size: 58px; line-height: 1.04;
+    font-weight: 800; letter-spacing: -1px; max-width: 620px; }
+  h1 em { font-style: normal; color: #F4A47E; }
+  .sub { position: relative; margin-top: 16px; font-size: 22px; line-height: 1.4;
+    color: #D8CDE8; max-width: 560px; }
+  .sub b { color: #F3EEE9; }
+  .chips { position: relative; margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px; max-width: 600px; }
+  .chip { font-size: 15px; font-weight: 700; padding: 9px 14px; border-radius: 999px;
+    background: rgba(243,238,233,.10); border: 1px solid rgba(243,238,233,.28); white-space: nowrap; }
+  .chip.hot { background: #F0664A; border-color: #F0664A; color: #fff; }
+  .foot { position: absolute; left: 56px; bottom: 36px; font-size: 15px; color: #B9A8D6; }
+  .foot b { color: #F3EEE9; }
+
+  /* right-hand demo column */
+  .demo { position: absolute; right: 56px; top: 118px; width: 500px; }
+  .bubble { background: rgba(243,238,233,.08); border: 1px solid rgba(243,238,233,.22);
+    border-radius: 18px 18px 18px 4px; padding: 18px 20px; }
+  .who { font-size: 14px; font-weight: 800; letter-spacing: .08em; color: #F4A47E; text-transform: uppercase; }
+  .said { margin-top: 8px; font-size: 21px; line-height: 1.45; }
+  .said .bn { font-family: 'Noto Sans Bengali', 'Inter', sans-serif; }
+  .said .en { color: #F4A47E; font-weight: 700; }
+  .arrow { text-align: center; font-size: 26px; color: #F0664A; margin: 10px 0; font-weight: 800; }
+  .card { background: #F3EEE9; color: #2A1E3F; border-radius: 18px; padding: 20px 22px;
+    box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+  .card h2 { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #F0664A; font-weight: 800; }
+  .card ul { list-style: none; margin-top: 10px; }
+  .card li { font-size: 17px; line-height: 1.5; padding-left: 26px; position: relative; }
+  .card li::before { content: ""; position: absolute; left: 2px; top: 5px; width: 6px; height: 11px;
+    border-right: 3px solid #F0664A; border-bottom: 3px solid #F0664A; transform: rotate(45deg); }
+  .card .ask { margin-top: 12px; padding-top: 12px; border-top: 1px solid #E0D6CE; font-size: 15px; line-height: 1.45; color: #5A4A73; }
+  .card .ask b { color: #2A1E3F; }
+  .tag { position: absolute; right: 56px; top: 44px; font-size: 14px; font-weight: 800;
+    letter-spacing: .1em; color: #F3EEE9; background: #F0664A; padding: 9px 14px; border-radius: 999px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="tag">NO BOT JOINS</div>
+
+  <!-- Official Doppio logo, verbatim except #3B2C56 -> #F3EEE9 on this dark background -->
+  <div class="logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100"><defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs><circle cx="42" cy="46" r="26" fill="#F3EEE9"/><circle cx="62" cy="58" r="22" fill="#F0664A"/><circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/><text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#F3EEE9">Dop<tspan fill="#F0664A">p</tspan>io</text></svg>
+  </div>
+
+  <h1>Your meeting ended.<br><em>Your notes are<br>already done.</em></h1>
+  <p class="sub">Doppio transcribes &amp; summarises your meetings, classes and calls — in <b>60+ languages</b>, even when you switch mid-sentence.</p>
+
+  <div class="chips">
+    <span class="chip hot">60+ languages, even mid-sentence</span>
+    <span class="chip">No bot joins</span>
+    <span class="chip">Audio never kept</span>
+    <span class="chip">Free 2 hrs/month, no card</span>
+  </div>
+
+  <div class="demo">
+    <div class="bubble">
+      <div class="who">Rafi · speaking</div>
+      <div class="said"><span class="bn">আমি বললাম,</span> <span class="en">let&rsquo;s ship it Friday</span> <span class="bn">— সবাই রাজি?</span></div>
+    </div>
+    <div class="arrow">↓ Doppio</div>
+    <div class="card">
+      <h2>Summary · right after the meeting</h2>
+      <ul>
+        <li>Ship it Friday — team agreed</li>
+        <li>Action: Rafi sends the launch plan</li>
+        <li>Speaker labels on every line</li>
+      </ul>
+      <div class="ask"><b>Ask Doppio:</b> “What did we agree on Friday?”<br>→ Ship it Friday. <b>12:04</b></div>
+    </div>
+  </div>
+
+  <div class="foot">Summary + action items right after the meeting &nbsp;·&nbsp; <b>heydoppio.com</b></div>
+</div>
+</body>
+</html>
